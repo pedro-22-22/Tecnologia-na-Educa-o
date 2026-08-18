@@ -140,6 +140,7 @@ header {
     opacity: 0.95;
     position: relative;
     z-index: 1;
+    line-height: 1.7;
 }
 
 .hero-buttons {
