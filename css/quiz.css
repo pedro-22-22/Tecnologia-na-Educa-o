@@ -111,6 +111,7 @@
     text-align: left;
     position: relative;
     overflow: hidden;
+    user-select: none;
 }
 
 .answer-option::before {
