@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - EduTech</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">EduTech</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="conteudo.html">Conteúdo</a></li>
+                    <li><a href="quiz.html" class="active">Quiz</a></li>
+                    <li><a href="equipe.html">Equipe</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="quiz-hero">
+            <div class="container">
+                <h1>Quiz: Tecnologia na Educação</h1>
+                <p>Teste seus conhecimentos sobre o impacto da tecnologia no ensino e aprendizagem</p>
+            </div>
+        </section>
+
+        <section class="quiz-section">
+            <div class="container">
+                <div class="quiz-container" id="quizContainer">
+                    <div class="quiz-header">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <div class="quiz-info">
+                            <span class="question-counter" id="questionCounter">Questão 1 de 10</span>
+                            <span class="score-counter" id="scoreCounter">Pontuação: 0</span>
+                        </div>
+                    </div>
+
+                    <div class="quiz-content" id="quizContent">
+                        <div class="question-container">
+                            <h2 class="question-text" id="questionText"></h2>
+                            <div class="answers-container" id="answersContainer"></div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-actions">
+                        <button class="btn btn-primary" id="nextButton" style="display: none;">Próxima Questão</button>
+                    </div>
+                </div>
+
+                <div class="result-container" id="resultContainer" style="display: none;">
+                    <div class="result-content">
+                        <h2>Quiz Finalizado!</h2>
+                        <div class="final-score">
+                            <span class="score-label">Sua pontuação:</span>
+                            <span class="score-value" id="finalScore">0</span>
+                            <span class="score-total">de 10</span>
+                        </div>
+                        <div class="performance-message" id="performanceMessage"></div>
+                        <button class="btn btn-primary" id="restartButton">Reiniciar Quiz</button>
+                        <a href="conteudo.html" class="btn btn-secondary">Revisar Conteúdo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 EduTech. Projeto acadêmico sobre Tecnologia na Educação.</p>
+        </div>
+    </footer>
+</body>
+</html>
